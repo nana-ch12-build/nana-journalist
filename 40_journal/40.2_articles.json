@@ -21,5 +21,28 @@
         "From an everyday user perspective, being able to search immediately without hitting a mandatory sign-in wall feels refreshing—much like walking into an open reading room and asking a question at the desk before deciding whether to get a library card."
       ]
     }
+  },
+  {
+    "id": "003",
+    "date": "31/12/2026",
+    "category": "Sáng tạo Thị giác & Âm thanh",
+    "cover": "/40_journal/40.0_fly.jpg",
+    "title": "Bước vào không gian Fly: Khi âm nhạc, nhiếp ảnh và chỉnh sửa chân dung nằm chung trên một mặt phẳng trực quan",
+    "summary": "Khác với vẻ tĩnh lặng tối giản của Home, khu vực Fly đón người dùng bằng một bảng trưng bày thị giác sống động — nơi từng ô hình ảnh tương ứng với một công cụ sáng tạo riêng từ âm nhạc, nhịp điệu, dựng phim cho đến phòng chỉnh sửa chân dung.",
+    "body": [
+      "Nếu xem Nana là quầy tra cứu và Home là bàn làm việc cá nhân, thì Fly giống như một phòng trưng bày ý tưởng mở dành cho những ai thích làm việc bằng hình ảnh và âm thanh. Ngay khi mở ra, toàn bộ các công cụ được sắp xếp thành những ô thẻ trực quan theo tỷ lệ khung hình dọc và ngang đan xen, giúp người dùng nhận diện ngay cảm xúc của từng không gian trước khi bấm vào.",
+      "Từ những ô thẻ về âm thanh và nhịp điệu như Beats, Audio, Chill, Karaoke cho đến các công cụ xử lý hình ảnh và chuyển động như Visual, Sync, Dance, Editor, Studio hay Design, mọi thứ đều được đặt cạnh nhau như các bàn dựng trong cùng một xưởng sáng tạo. Người dùng có thể bắt đầu từ việc nghe một giai điệu thư giãn, chuyển sang khớp nhịp cho một đoạn video ngắn, rồi rẽ ngang qua phòng chỉnh sửa chân dung để hoàn thiện ánh sáng và đường nét cho bức ảnh của mình.",
+      "Điểm dễ chịu ở cách tổ chức của Fly là tính tự do: không áp đặt một quy trình cứng nhắc từ bước một đến bước cuối, mà để người dùng tự chọn đúng mảnh ghép mình đang cần ngay trên mặt phẳng hình ảnh trước mắt."
+    ],
+    "en": {
+      "category": "Visual & Sound Creation",
+      "title": "Inside Fly: Where Music, Motion, and Portrait Craft Meet on One Visual Canvas",
+      "summary": "Contrasting with Home’s quiet minimalism, Fly greets visitors with a curated visual mosaic—where each frame opens directly into a dedicated space for sound, video, or portrait work.",
+      "body": [
+        "If Nana acts as a research desk and Home serves as a personal workspace, Fly feels like an open creative gallery built for visual and audio storytelling. Rather than hiding tools behind text menus, the space arranges its studios into an editorial grid of portraits and motion cards that convey the mood of each workspace at a glance.",
+        "Spanning sound-focused rooms like Beats, Audio, Chill, and Karaoke alongside visual studios such as Visual, Sync, Dance, Editor, Studio, and Design, the layout brings every creative discipline onto a single floor. Visitors can drift naturally from listening to a late-night beat to timing a short video cut or refining a studio portrait.",
+        "What makes Fly intuitive in everyday use is its openness—avoiding rigid step-by-step funnels so creators can step straight into whichever tool matches their inspiration at that moment."
+      ]
+    }
   }
 ]
