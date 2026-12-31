@@ -1,0 +1,25 @@
+[
+  {
+    "id": "001",
+    "date": "31/12/2026",
+    "category": "Trải nghiệm & Góc nhìn",
+    "cover": "/40_journal/40.0_nana.jpg",
+    "title": "Ghi nhận thực tế tại Nana: Cách một cổng tìm kiếm giữ lại thói quen tra cứu gọn gàng",
+    "summary": "Mở Nana Group trên cả ứng dụng lẫn trình duyệt, điểm dừng chân đầu tiên hiện ra là Nana — một giao diện tìm kiếm và hỏi đáp tách bạch, nơi người dùng tự do lựa chọn giữa tra cứu truyền thống và câu trả lời tổng hợp từ AI.",
+    "body": [
+      "Điểm dễ nhận thấy nhất khi lần đầu bước vào Nana là cách sắp xếp không gian khá thẳng thắn: ô nhập câu hỏi nằm gọn giữa màn hình, phía trên chia rõ các thẻ quen thuộc như All, AI Search, Images, Videos và News. Thay vì ép mọi truy vấn phải đi qua một khuôn mẫu trả lời duy nhất, người dùng có thể tự chuyển qua lại tùy theo việc mình đang cần đọc tin tức, tìm hình ảnh hay cần một bản tóm tắt phân tích.",
+      "Phía dưới thanh tìm kiếm, một hàng từ khóa chủ đề được đặt sẵn như những gợi ý mở cho người chưa có sẵn ý tưởng tra cứu. Trong khi đó, dải cột bên trái giữ vai trò như một cuốn sổ tay theo dõi: các phiên hỏi mới được xếp theo trình tự thời gian trong phần lịch sử, đi kèm mục nhật ký cho phép người dùng tự tải về hoặc xóa sạch dấu vết bất cứ lúc nào.",
+      "Ở góc độ trải nghiệm phổ thông, việc cho phép tra cứu trực tiếp ngay khi vừa vào mà không vướng màn hình yêu cầu đăng nhập tạo cảm giác khá thoải mái — giống như bước vào một thư viện mở, cần tìm gì thì hỏi ngay tại quầy trước khi quyết định có lưu lại thẻ thành viên hay không."
+    ],
+    "en": {
+      "category": "Field Notes & Perspective",
+      "title": "Inside Nana: How a Search Portal Keeps Everyday Research Clean and Direct",
+      "summary": "Opening Nana Group across apps or browsers leads straight to Nana—a clear search and Q&A space where users freely switch between traditional web results and AI summaries.",
+      "body": [
+        "What stands out first upon entering Nana is its straightforward layout: a central search bar topped by familiar tabs—All, AI Search, Images, Videos, and News. Rather than forcing every query into a single format, visitors switch modes depending on whether they are scanning headlines, browsing visuals, or looking for a concise synthesis.",
+        "Beneath the search bar sits a row of topic prompts for quick exploration, while the left sidebar acts like a quiet research notebook—keeping recent questions organized in chronological history alongside an activity log that can be exported or cleared anytime.",
+        "From an everyday user perspective, being able to search immediately without hitting a mandatory sign-in wall feels refreshing—much like walking into an open reading room and asking a question at the desk before deciding whether to get a library card."
+      ]
+    }
+  }
+]
