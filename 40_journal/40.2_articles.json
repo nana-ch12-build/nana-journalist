@@ -67,5 +67,51 @@
         "Just beneath the main cards, quick links to Leaderboard, Rewards, and Studio add a light layer of progression—turning brief breaks between tasks into rewarding moments of play."
       ]
     }
+  },
+  {
+    "id": "005",
+    "date": "31/12/2026",
+    "category": "Công cụ & Hiệu suất Công việc",
+    "cover": "/40_journal/40.0_apps.jpg",
+    "title": "Không gian Apps tại Nana Group: Khi thiết kế, trao đổi và vận hành công việc được gom gọn quanh một điểm chạm",
+    "summary": "Khác với vẻ sôi động của Fly hay sự thư giãn của Games, khu vực Apps được thiết kế như một trạm làm việc thực dụng — quy tụ 6 công cụ cốt lõi phục vụ công việc hàng ngày gồm Design, Build, Chat, Nana Ask, Mailbox và Business.",
+    "body": [
+      "Bước vào Apps, ấn tượng đầu tiên là cách bài trí tập trung quanh một nhân vật trung tâm với 6 biểu tượng ứng dụng vệ tinh đặt gọn hai bên, đi kèm thanh tìm kiếm nhanh và bộ lọc nhóm ngay phía trên. Thay vì biến kho ứng dụng thành một danh sách dài hàng trăm biểu tượng khó tìm, không gian này chỉ giữ lại những đầu việc thiết yếu nhất của một người làm sáng tạo hoặc một nhóm kinh doanh nhỏ.",
+      "Các công cụ được chia thành hai mạch sử dụng rõ ràng: một bên dành cho sáng tạo và xây dựng sản phẩm với Design (thiết kế), Build (phát triển) và Nana Ask (trợ lý tra cứu); bên còn lại phục vụ giao tiếp và vận hành với Mailbox (hộp thư), Chat (trò chuyện trực tiếp) và Business (quản lý công việc kinh doanh).",
+      "Cách tổ chức này giúp người dùng mở ra là thấy ngay bộ công cụ quen thuộc cho cả ngày làm việc mà không phải chuyển đổi qua lại giữa nhiều nền tảng rời rạc."
+    ],
+    "en": {
+      "category": "Workspace & Productivity",
+      "title": "Inside Nana Group’s Apps Space: Bringing Design, Communication, and Operations Together",
+      "summary": "Distinct from Fly’s creative studios and Games’ casual play, Apps acts as a focused work hub—centering six everyday tools: Design, Build, Chat, Nana Ask, Mailbox, and Business.",
+      "body": [
+        "Stepping into Apps reveals a clear, balanced layout built around six satellite tools flanked by a quick search bar and category filters. Rather than burying visitors under hundreds of rarely used icons, the workspace highlights only the essentials needed by independent creators and small teams.",
+        "The tools naturally split into two workflows: creative production with Design, Build, and Nana Ask on one side, paired with daily communication and operations through Mailbox, Chat, and Business on the other.",
+        "This structure lets users open the space and immediately access their core daily toolkit without jumping across disconnected apps."
+      ]
+    }
+  },
+  {
+    "id": "006",
+    "date": "31/12/2026",
+    "category": "Tài khoản, Bảo mật & Kết nối Đối tác",
+    "cover": "/40_journal/40.0_own.jpg",
+    "title": "Bên trong Own của Nana Group: Một chìa khóa định danh thống nhất cùng mạng lưới kết nối đối tác mở rộng",
+    "summary": "Là mảnh ghép hoàn thiện bức tranh 6 khu vực của Nana Group, Own đóng vai trò trung tâm quản lý tài khoản, bảo mật và thanh toán cá nhân — đồng thời là cầu nối liên kết với hàng loạt nền tảng đối tác quen thuộc trong công việc lẫn đời sống số.",
+    "body": [
+      "Quan sát thực tế tại khu vực Own cho thấy toàn bộ quyền kiểm soát cá nhân của người dùng được tập trung về một bảng điều khiển minh bạch: từ đăng nhập một lần (Sign In / SSO), xác thực không mật khẩu bằng Passkey, bảo mật hai lớp (2FA), khôi phục tài khoản (OTP Recovery) cho đến quản lý hồ sơ (Profile), hóa đơn (Billing) và ví tín dụng (Wallet & Credits).",
+      "Điểm đáng chú ý hơn cả là sự cởi mở trong kết nối đối tác: ngay từ cổng đăng nhập và khu vực liên kết dịch vụ, người dùng có thể kết nối trực tiếp với các tài khoản quen thuộc như Apple, Google, Microsoft, GitHub, Facebook, TikTok cùng hệ sinh thái đối tác thanh toán, lưu trữ và công cụ sáng tạo quốc tế.",
+      "Nhờ sự liên thông này, người dùng vừa giữ được quyền chủ động về dữ liệu và bảo mật riêng tư tại một nơi duy nhất, vừa tận dụng được sự tiện lợi khi làm việc xuyên suốt giữa Nana Group và các dịch vụ đối tác bên ngoài."
+    ],
+    "en": {
+      "category": "Identity, Security & Partners",
+      "title": "Inside Nana Group’s Own Space: Unified Identity Meets an Open Partner Ecosystem",
+      "summary": "Completing Nana Group’s six core spaces, Own centralizes account control, security, and billing while connecting smoothly with familiar third-party partners.",
+      "body": [
+        "Looking closely at Own, every aspect of personal account management sits within a single transparent dashboard—spanning Single Sign-On (SSO), passwordless Passkeys, two-factor authentication (2FA), OTP recovery, profile settings, billing, and Wallet & Credits.",
+        "Equally notable is its open partner integration: right from sign-in and connected services, users can link everyday accounts such as Apple, Google, Microsoft, GitHub, Facebook, and TikTok alongside international payment, cloud, and creative partners.",
+        "By combining centralized privacy control with broad partner connectivity, Own keeps daily workflows seamless across both Nana Group and external services."
+      ]
+    }
   }
 ]
