@@ -23,6 +23,30 @@
     }
   },
   {
+    "id": "002",
+    "date": "31/12/2026",
+    "category": "Không gian Cá nhân & Nhịp sống",
+    "cover": "/40_journal/40.0_home.jpg",
+    "portrait": true,
+    "title": "Bên trong không gian Home của Nana Group: Khi màn hình khởi đầu được thu gọn thành một góc làm việc cá nhân",
+    "summary": "Chuyển từ cổng tìm kiếm Nana sang không gian Home, điều dễ nhận thấy nhất là sự tiết chế tối đa — thay vì nhồi nhét bảng tin hay thông báo dồn dập, màn hình chỉ giữ lại đúng 5 điểm chạm thiết yếu cho một phiên làm việc tập trung: My Studio, Note, Focus, Chill và Beats.",
+    "body": [
+      "Nếu Nana đóng vai trò như một quầy tra cứu mở cho mọi câu hỏi, thì Home lại giống như bàn làm việc riêng của từng người dùng khi bước vào Nana Group. Quan sát thực tế trên cả giao diện điện thoại lẫn máy tính cho thấy toàn bộ khoảng trống ở giữa được giữ nguyên sự thoáng đãng, chỉ đặt một thanh công cụ gọn gàng ở phía trên để người dùng bắt tay ngay vào việc mà không bị phân tâm.",
+      "Cách sắp xếp 5 tính năng trên thanh công cụ này phản ánh khá rõ thói quen làm việc hiện đại: My Studio là nơi cất giữ và tiếp tục hoàn thiện các dự án cá nhân; Note phục vụ việc ghi chép nhanh ý tưởng bất chợt; Focus giúp duy trì nhịp độ tập trung; trong khi Chill và Beats đảm nhận phần âm thanh nền để thư giãn hoặc giữ nhịp cảm hứng.",
+      "Ở góc độ trải nghiệm thường ngày, việc gom những công cụ hay dùng nhất lên một dải chạm duy nhất — kèm lối vào nhanh App và nút chuyển đổi ngôn ngữ ngay góc phải — giúp người dùng mở điện thoại lên là có thể vừa bật một bản nhạc nhẹ, vừa ghi chú hoặc mở lại góc làm việc riêng chỉ trong vài giây."
+    ],
+    "en": {
+      "category": "Personal Space & Daily Rhythm",
+      "title": "Inside Nana Group’s Home Space: Turning the Starting Screen Into a Calm Personal Desk",
+      "summary": "Moving from Nana’s search desk to Home, the first impression is deliberate restraint—replacing noisy feeds with five essential everyday tools: My Studio, Note, Focus, Chill, and Beats.",
+      "body": [
+        "While Nana serves as an open research counter, Home feels more like a quiet personal desk inside Nana Group. Seen across both mobile and desktop screens, the layout leaves the center open and uncluttered, placing a compact bar of everyday tools right at the top so visitors can settle into work without distractions.",
+        "The five shortcuts reflect a natural creative rhythm: My Studio keeps personal projects within reach, Note captures quick thoughts on the fly, Focus helps anchor deep work sessions, and Chill alongside Beats sets the mood with background soundscapes.",
+        "In daily use, having these core tools—plus direct access to App and language switching—within thumb’s reach on mobile makes it effortless to open the space, put on music, jot down an idea, or pick up an ongoing project in seconds."
+      ]
+    }
+  },
+  {
     "id": "003",
     "date": "31/12/2026",
     "category": "Sáng tạo Thị giác & Âm thanh",
@@ -101,7 +125,8 @@
     "body": [
       "Quan sát thực tế tại khu vực Own cho thấy toàn bộ quyền kiểm soát cá nhân của người dùng được tập trung về một bảng điều khiển minh bạch: từ đăng nhập một lần (Sign In / SSO), xác thực không mật khẩu bằng Passkey, bảo mật hai lớp (2FA), khôi phục tài khoản (OTP Recovery) cho đến quản lý hồ sơ (Profile), hóa đơn (Billing) và ví tín dụng (Wallet & Credits).",
       "Điểm đáng chú ý hơn cả là sự cởi mở trong kết nối đối tác: ngay từ cổng đăng nhập và khu vực liên kết dịch vụ, người dùng có thể kết nối trực tiếp với các tài khoản quen thuộc như Apple, Google, Microsoft, GitHub, Facebook, TikTok cùng hệ sinh thái đối tác thanh toán, lưu trữ và công cụ sáng tạo quốc tế.",
-      "Nhờ sự liên thông này, người dùng vừa giữ được quyền chủ động về dữ liệu và bảo mật riêng tư tại một nơi duy nhất, vừa tận dụng được sự tiện lợi khi làm việc xuyên suốt giữa Nana Group và các dịch vụ đối tác bên ngoài."
+      "Nhờ sự liên thông này, người dùng vừa giữ được quyền chủ động về dữ liệu và bảo mật riêng tư tại một nơi duy nhất, vừa tận dụng được sự tiện lợi khi làm việc xuyên suốt giữa Nana Group và các dịch vụ đối tác bên ngoài.",
+      "Đằng sau sự liền mạch của cả 6 không gian từ tìm kiếm, phòng làm việc cá nhân đến các công cụ sáng tạo là dấu ấn của một mô hình phát triển độc lập hiếm gặp: toàn bộ nền tảng được Ch12 trực tiếp khởi xướng và chắp bút xuyên suốt từ tầm nhìn sản phẩm, ngôn ngữ thiết kế giao diện cho đến từng dòng mã vận hành, dưới sự quản lý chính thức của BOS HUB Systems. Chính việc một người sáng lập tự tay chăm chút trọn vẹn cả phần nhìn lẫn phần lõi kỹ thuật đã giúp Nana Group giữ được một cá tính thẩm mỹ nhất quán, tinh tế và không bị rời rạc như các hệ thống chắp vá thông thường."
     ],
     "en": {
       "category": "Identity, Security & Partners",
@@ -110,7 +135,8 @@
       "body": [
         "Looking closely at Own, every aspect of personal account management sits within a single transparent dashboard—spanning Single Sign-On (SSO), passwordless Passkeys, two-factor authentication (2FA), OTP recovery, profile settings, billing, and Wallet & Credits.",
         "Equally notable is its open partner integration: right from sign-in and connected services, users can link everyday accounts such as Apple, Google, Microsoft, GitHub, Facebook, and TikTok alongside international payment, cloud, and creative partners.",
-        "By combining centralized privacy control with broad partner connectivity, Own keeps daily workflows seamless across both Nana Group and external services."
+        "By combining centralized privacy control with broad partner connectivity, Own keeps daily workflows seamless across both Nana Group and external services.",
+        "Behind the seamless flow across all six spaces—from search and personal desks to creative studios—stands a rare independent authorship: Nana Group was conceived, designed, and engineered end-to-end by its founder Ch12, and is officially operated by BOS HUB Systems. Having a single creator craft both the visual experience and the underlying engineering gives the entire platform an unmistakable sense of care, coherence, and unity."
       ]
     }
   }
