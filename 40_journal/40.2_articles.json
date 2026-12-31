@@ -44,5 +44,28 @@
         "What makes Fly intuitive in everyday use is its openness—avoiding rigid step-by-step funnels so creators can step straight into whichever tool matches their inspiration at that moment."
       ]
     }
+  },
+  {
+    "id": "004",
+    "date": "31/12/2026",
+    "category": "Giải trí & Văn hóa Trò chơi",
+    "cover": "/40_journal/40.0_games.jpg",
+    "title": "Góc giải trí Games tại Nana Group: Khi những bàn cờ kinh điển và kho trò chơi tương tác nằm gọn trong một dải thẻ chạm",
+    "summary": "Rời khỏi những công cụ sáng tạo của Fly, khu vực Games mang đến một nhịp điệu nhẹ nhàng và giàu tính tương tác hơn — nơi những tựa game quen thuộc như Xiangqi, Billiards, Ludo, Sokoban cùng hai không gian tổng hợp BOS và HUB được bày biện rõ ràng ngay giữa màn hình.",
+    "body": [
+      "Điểm dễ nhận ra khi bước vào Games là cách bài trí giống như một kệ trò chơi chọn lọc: các thẻ game được xếp thành hàng ngang nổi bật với màu sắc nhận diện riêng, đi kèm nút Play trực diện để người chơi vào ván ngay mà không phải đi qua nhiều bước cài đặt rườm rà.",
+      "Danh mục trò chơi ở đây cân bằng khá tự nhiên giữa chiều sâu chiến thuật và giải trí nhanh: từ những ván cờ tướng Xiangqi đòi hỏi sự tính toán, đường cơ Billiards 8 bóng, trò chơi xúc xắc Ludo, giải đố đẩy hộp Sokoban cho đến hai cổng mở rộng BOS và HUB quy tụ thêm nhiều thể loại arcade và game tương tác khác. Phía trên là thanh tìm kiếm nhanh cùng các thẻ lọc theo nhóm giúp tìm đúng trò chơi chỉ trong một cú chạm.",
+      "Ngay bên dưới dãy thẻ chính, ba ô tiện ích Leaderboard (bảng xếp hạng), Rewards (phần thưởng) và Studio tạo thêm động lực gắn kết nhẹ nhàng — biến những phút nghỉ ngắn giữa giờ làm việc thành một trải nghiệm có mục tiêu và thú vị hơn."
+    ],
+    "en": {
+      "category": "Play & Interactive Culture",
+      "title": "Inside Nana Group’s Games Space: Classic Tabletop Play Meets Instant Arcade Cards",
+      "summary": "Stepping over from Fly’s creative studios, Games shifts the pace toward approachable play—presenting Xiangqi, Billiards, Ludo, Sokoban, and the BOS and HUB collections in a clean horizontal deck.",
+      "body": [
+        "Walking into Games feels much like browsing a curated shelf of tabletop and arcade favorites. Each title sits on its own color-coded card with a direct Play button, letting visitors jump straight into a match without wading through complex lobbies.",
+        "The lineup balances thoughtful strategy with quick casual sessions: classic Xiangqi strategy, 8-ball Billiards, tabletop Ludo, and Sokoban box puzzles sit alongside BOS and HUB, which open up broader collections of fast-paced arcade and interactive games. Above the deck, a search bar and category pills keep discovery effortless.",
+        "Just beneath the main cards, quick links to Leaderboard, Rewards, and Studio add a light layer of progression—turning brief breaks between tasks into rewarding moments of play."
+      ]
+    }
   }
 ]
